@@ -1,0 +1,1050 @@
+{
+  "data": {
+    "rows": 10324,
+    "late_rate": 0.1149,
+    "period": "2006-05-02 .. 2015-12-31",
+    "rows_per_year": {
+      "2006": 65,
+      "2007": 672,
+      "2008": 1029,
+      "2009": 1253,
+      "2010": 1204,
+      "2011": 1011,
+      "2012": 1273,
+      "2013": 1272,
+      "2014": 1528,
+      "2015": 1017
+    },
+    "late_rate_per_year": {
+      "2006": 0.0,
+      "2007": 0.0208,
+      "2008": 0.0126,
+      "2009": 0.0359,
+      "2010": 0.1586,
+      "2011": 0.2354,
+      "2012": 0.0793,
+      "2013": 0.1792,
+      "2014": 0.1545,
+      "2015": 0.118
+    }
+  },
+  "backtest_years": [
+    2011,
+    2012,
+    2013,
+    2014
+  ],
+  "test_year": 2015,
+  "backtest": {
+    "gradient_boosting | core+history | learning_rate=0.03,max_leaf_nodes=15,min_samples_leaf=100,max_iter=150": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 100,
+          "max_iter": 150
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7159,
+          "pr_auc": 0.3719,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.65,
+          "pr_auc": 0.1563,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7478,
+          "pr_auc": 0.3288,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7871,
+          "pr_auc": 0.3269,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7252,
+      "mean_pr_auc": 0.296
+    },
+    "gradient_boosting | core+history | learning_rate=0.06,max_leaf_nodes=15,min_samples_leaf=50,max_iter=150": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.06,
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 50,
+          "max_iter": 150
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7027,
+          "pr_auc": 0.3543,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6222,
+          "pr_auc": 0.1299,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7516,
+          "pr_auc": 0.3413,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7852,
+          "pr_auc": 0.3345,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7154,
+      "mean_pr_auc": 0.29
+    },
+    "gradient_boosting | core+history | learning_rate=0.03,max_leaf_nodes=15,min_samples_leaf=50,max_iter=150": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 50,
+          "max_iter": 150
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7018,
+          "pr_auc": 0.3548,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6445,
+          "pr_auc": 0.1388,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7523,
+          "pr_auc": 0.3382,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7893,
+          "pr_auc": 0.3269,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.722,
+      "mean_pr_auc": 0.2897
+    },
+    "gradient_boosting | core+history | learning_rate=0.06,max_leaf_nodes=15,min_samples_leaf=50,max_iter=300": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.06,
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 50,
+          "max_iter": 300
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.713,
+          "pr_auc": 0.3534,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6217,
+          "pr_auc": 0.1293,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7461,
+          "pr_auc": 0.3348,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7737,
+          "pr_auc": 0.3364,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7136,
+      "mean_pr_auc": 0.2885
+    },
+    "gradient_boosting | core+history": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history"
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.6989,
+          "pr_auc": 0.3453,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6313,
+          "pr_auc": 0.1293,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7529,
+          "pr_auc": 0.3377,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7913,
+          "pr_auc": 0.3389,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7186,
+      "mean_pr_auc": 0.2878
+    },
+    "gradient_boosting | core+history | learning_rate=0.03,max_leaf_nodes=15,min_samples_leaf=50,max_iter=300": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 50,
+          "max_iter": 300
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.6975,
+          "pr_auc": 0.3473,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6356,
+          "pr_auc": 0.1338,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7495,
+          "pr_auc": 0.3329,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7883,
+          "pr_auc": 0.3365,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7177,
+      "mean_pr_auc": 0.2876
+    },
+    "gradient_boosting | core+history | learning_rate=0.03,max_leaf_nodes=15,min_samples_leaf=100,max_iter=300": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 100,
+          "max_iter": 300
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7194,
+          "pr_auc": 0.3675,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6268,
+          "pr_auc": 0.1321,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7493,
+          "pr_auc": 0.3296,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7815,
+          "pr_auc": 0.318,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7192,
+      "mean_pr_auc": 0.2868
+    },
+    "gradient_boosting | core+history | learning_rate=0.06,max_leaf_nodes=15,min_samples_leaf=100,max_iter=150": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.06,
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 100,
+          "max_iter": 150
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7179,
+          "pr_auc": 0.3643,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6312,
+          "pr_auc": 0.1428,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7561,
+          "pr_auc": 0.3333,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.774,
+          "pr_auc": 0.303,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7198,
+      "mean_pr_auc": 0.2858
+    },
+    "gradient_boosting | core": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core"
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7046,
+          "pr_auc": 0.3612,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.64,
+          "pr_auc": 0.1153,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7312,
+          "pr_auc": 0.3218,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7879,
+          "pr_auc": 0.3281,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7159,
+      "mean_pr_auc": 0.2816
+    },
+    "gradient_boosting | all+history": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "all+history"
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7047,
+          "pr_auc": 0.3614,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6489,
+          "pr_auc": 0.134,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7416,
+          "pr_auc": 0.3327,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7731,
+          "pr_auc": 0.2965,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7171,
+      "mean_pr_auc": 0.2812
+    },
+    "gradient_boosting | core+history | learning_rate=0.06,max_leaf_nodes=15,min_samples_leaf=100,max_iter=300": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.06,
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 100,
+          "max_iter": 300
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7054,
+          "pr_auc": 0.3613,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6356,
+          "pr_auc": 0.1336,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7499,
+          "pr_auc": 0.3298,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7563,
+          "pr_auc": 0.294,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7118,
+      "mean_pr_auc": 0.2797
+    },
+    "gradient_boosting | core+history | learning_rate=0.06,max_leaf_nodes=7,min_samples_leaf=100,max_iter=150": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.06,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 100,
+          "max_iter": 150
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7042,
+          "pr_auc": 0.3416,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6127,
+          "pr_auc": 0.139,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7545,
+          "pr_auc": 0.3272,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7783,
+          "pr_auc": 0.2997,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7124,
+      "mean_pr_auc": 0.2769
+    },
+    "gradient_boosting | all": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "all"
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.6621,
+          "pr_auc": 0.3199,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6233,
+          "pr_auc": 0.1043,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7293,
+          "pr_auc": 0.3462,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7864,
+          "pr_auc": 0.3332,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7003,
+      "mean_pr_auc": 0.2759
+    },
+    "gradient_boosting | core+history | learning_rate=0.03,max_leaf_nodes=7,min_samples_leaf=100,max_iter=150": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 100,
+          "max_iter": 150
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7073,
+          "pr_auc": 0.3335,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6352,
+          "pr_auc": 0.1475,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7371,
+          "pr_auc": 0.3158,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7922,
+          "pr_auc": 0.3069,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.718,
+      "mean_pr_auc": 0.2759
+    },
+    "gradient_boosting | core+history | learning_rate=0.03,max_leaf_nodes=7,min_samples_leaf=100,max_iter=300": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 100,
+          "max_iter": 300
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7042,
+          "pr_auc": 0.3391,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6172,
+          "pr_auc": 0.1369,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7531,
+          "pr_auc": 0.3259,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7787,
+          "pr_auc": 0.2999,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7133,
+      "mean_pr_auc": 0.2755
+    },
+    "gradient_boosting | core+history | learning_rate=0.03,max_leaf_nodes=7,min_samples_leaf=50,max_iter=300": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 50,
+          "max_iter": 300
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.6988,
+          "pr_auc": 0.3329,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6086,
+          "pr_auc": 0.1229,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7528,
+          "pr_auc": 0.3285,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7839,
+          "pr_auc": 0.3078,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.711,
+      "mean_pr_auc": 0.273
+    },
+    "gradient_boosting | core+history | learning_rate=0.06,max_leaf_nodes=7,min_samples_leaf=100,max_iter=300": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.06,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 100,
+          "max_iter": 300
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.7014,
+          "pr_auc": 0.3572,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6043,
+          "pr_auc": 0.1249,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.762,
+          "pr_auc": 0.3314,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7172,
+          "pr_auc": 0.2773,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.6962,
+      "mean_pr_auc": 0.2727
+    },
+    "gradient_boosting | core+history | learning_rate=0.06,max_leaf_nodes=7,min_samples_leaf=50,max_iter=300": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.06,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 50,
+          "max_iter": 300
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.6913,
+          "pr_auc": 0.3428,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6088,
+          "pr_auc": 0.1212,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7555,
+          "pr_auc": 0.3349,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7472,
+          "pr_auc": 0.2794,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7007,
+      "mean_pr_auc": 0.2696
+    },
+    "gradient_boosting | core+history | learning_rate=0.06,max_leaf_nodes=7,min_samples_leaf=50,max_iter=150": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.06,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 50,
+          "max_iter": 150
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.6972,
+          "pr_auc": 0.3311,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6123,
+          "pr_auc": 0.1203,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7444,
+          "pr_auc": 0.3189,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.785,
+          "pr_auc": 0.3028,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7097,
+      "mean_pr_auc": 0.2683
+    },
+    "gradient_boosting | core+history | learning_rate=0.03,max_leaf_nodes=7,min_samples_leaf=50,max_iter=150": {
+      "spec": {
+        "kind": "gradient_boosting",
+        "features": "core+history",
+        "params": {
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 50,
+          "max_iter": 150
+        }
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.6863,
+          "pr_auc": 0.3188,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6158,
+          "pr_auc": 0.1115,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7432,
+          "pr_auc": 0.3181,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7978,
+          "pr_auc": 0.3212,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.7108,
+      "mean_pr_auc": 0.2674
+    },
+    "logistic_regression | core+history": {
+      "spec": {
+        "kind": "logistic_regression",
+        "features": "core+history"
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.6257,
+          "pr_auc": 0.2992,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6234,
+          "pr_auc": 0.1606,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7189,
+          "pr_auc": 0.2844,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.726,
+          "pr_auc": 0.2422,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.6735,
+      "mean_pr_auc": 0.2466
+    },
+    "historical_rate": {
+      "spec": {
+        "kind": "historical_rate"
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.6099,
+          "pr_auc": 0.2906,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.5732,
+          "pr_auc": 0.1008,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.655,
+          "pr_auc": 0.2514,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.8097,
+          "pr_auc": 0.3428,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.662,
+      "mean_pr_auc": 0.2464
+    },
+    "logistic_regression | all+history": {
+      "spec": {
+        "kind": "logistic_regression",
+        "features": "all+history"
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.6034,
+          "pr_auc": 0.287,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6091,
+          "pr_auc": 0.1405,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7236,
+          "pr_auc": 0.2843,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7185,
+          "pr_auc": 0.2314,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.6636,
+      "mean_pr_auc": 0.2358
+    },
+    "logistic_regression | core": {
+      "spec": {
+        "kind": "logistic_regression",
+        "features": "core"
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.6276,
+          "pr_auc": 0.2944,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6201,
+          "pr_auc": 0.1257,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7168,
+          "pr_auc": 0.2807,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.7098,
+          "pr_auc": 0.223,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.6686,
+      "mean_pr_auc": 0.231
+    },
+    "logistic_regression | all": {
+      "spec": {
+        "kind": "logistic_regression",
+        "features": "all"
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.5941,
+          "pr_auc": 0.2735,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.6304,
+          "pr_auc": 0.1356,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.7055,
+          "pr_auc": 0.2627,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.704,
+          "pr_auc": 0.2217,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.6585,
+      "mean_pr_auc": 0.2234
+    },
+    "majority": {
+      "spec": {
+        "kind": "majority"
+      },
+      "per_year": {
+        "2011": {
+          "roc_auc": 0.5,
+          "pr_auc": 0.2354,
+          "late_rate": 0.2354
+        },
+        "2012": {
+          "roc_auc": 0.5,
+          "pr_auc": 0.0793,
+          "late_rate": 0.0793
+        },
+        "2013": {
+          "roc_auc": 0.5,
+          "pr_auc": 0.1792,
+          "late_rate": 0.1792
+        },
+        "2014": {
+          "roc_auc": 0.5,
+          "pr_auc": 0.1545,
+          "late_rate": 0.1545
+        }
+      },
+      "mean_roc_auc": 0.5,
+      "mean_pr_auc": 0.1621
+    }
+  },
+  "finalists": {
+    "majority_baseline": {
+      "kind": "majority"
+    },
+    "historical_rate_baseline": {
+      "kind": "historical_rate"
+    },
+    "logistic_regression": {
+      "kind": "logistic_regression",
+      "features": "core+history"
+    },
+    "gradient_boosting": {
+      "kind": "gradient_boosting",
+      "features": "core+history",
+      "params": {
+        "learning_rate": 0.03,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 100,
+        "max_iter": 150
+      }
+    }
+  },
+  "selected_model": "gradient_boosting",
+  "test": {
+    "majority_baseline": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.118,
+      "brier": 0.1041,
+      "threshold": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "flagged_share": 0.0
+    },
+    "historical_rate_baseline": {
+      "roc_auc": 0.8089,
+      "pr_auc": 0.268,
+      "brier": 0.0922,
+      "threshold": 0.1323,
+      "precision": 0.2987,
+      "recall": 0.7917,
+      "f1": 0.4338,
+      "flagged_share": 0.3127,
+      "roc_auc_ci95": [
+        0.7799,
+        0.8353
+      ],
+      "pr_auc_ci95": [
+        0.2206,
+        0.3164
+      ]
+    },
+    "logistic_regression": {
+      "roc_auc": 0.7951,
+      "pr_auc": 0.3876,
+      "brier": 0.1619,
+      "threshold": 0.352,
+      "precision": 0.2385,
+      "recall": 0.8667,
+      "f1": 0.3741,
+      "flagged_share": 0.4287,
+      "roc_auc_ci95": [
+        0.7504,
+        0.8379
+      ],
+      "pr_auc_ci95": [
+        0.3014,
+        0.4818
+      ]
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.7665,
+      "pr_auc": 0.3063,
+      "brier": 0.1333,
+      "threshold": 0.4583,
+      "precision": 0.2917,
+      "recall": 0.6417,
+      "f1": 0.401,
+      "flagged_share": 0.2596,
+      "roc_auc_ci95": [
+        0.719,
+        0.8121
+      ],
+      "pr_auc_ci95": [
+        0.2381,
+        0.3888
+      ]
+    }
+  },
+  "test_vs_historical_baseline": {
+    "logistic_regression": {
+      "pr_auc_diff_ci95": [
+        0.1196,
+        0.048,
+        0.2078
+      ],
+      "roc_auc_diff_ci95": [
+        -0.0138,
+        -0.0498,
+        0.0228
+      ]
+    },
+    "gradient_boosting": {
+      "pr_auc_diff_ci95": [
+        0.0383,
+        -0.0183,
+        0.1124
+      ],
+      "roc_auc_diff_ci95": [
+        -0.0424,
+        -0.0804,
+        -0.0036
+      ]
+    }
+  },
+  "permutation_importance_test": {
+    "country": 0.0605,
+    "vendor": 0.0234,
+    "quote_lead_time_days": 0.0221,
+    "hist_vendor_shipment_mode_365d_n": 0.0197,
+    "hist_vendor_365d_late_rate": 0.0191,
+    "hist_all_90d_n": 0.0142,
+    "hist_vendor_shipment_mode_365d_late_rate": 0.0135,
+    "units_per_pack": 0.0041,
+    "unit_price": 0.004,
+    "product_group": 0.0,
+    "sub_classification": -0.0004,
+    "log_line_value": -0.0008,
+    "hist_vendor_365d_n": -0.0019,
+    "planned_lead_time_days": -0.0023,
+    "shipment_mode": -0.0023,
+    "hist_country_365d_n": -0.0149,
+    "log_quantity": -0.0191,
+    "hist_country_365d_late_rate": -0.0199,
+    "hist_all_90d_late_rate": -0.0209
+  }
+}
